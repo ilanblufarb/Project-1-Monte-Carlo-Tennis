@@ -58,6 +58,9 @@ python "Final Project - Ilan Blufarb.py"
 Running the script automatically generates:
 
 **Processed Statistics:** `player_stats_2007.csv` and `player_stats_2025_2026.csv`
+
 **Head-to-Head Plots:** `Figure 16.pdf` through `Figure 21.pdf`
+
 **Wimbledon Round Histograms:** `Figure 26.pdf` through `Figure 29.pdf`
+
 **Console Summary:** Reproduced Table 5 championship counts (2007 Grand Slams) and Top 10 win probabilities for the 2026 US Open.
